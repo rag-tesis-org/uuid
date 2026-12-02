@@ -14,22 +14,11 @@
         "ramsey/collection": "^1.2 || ^2.0"
     },
     "require-dev": {
-        "captainhook/captainhook": "^5.29.3",
-        "captainhook/plugin-composer": "^5.3.3",
-        "dealerdirect/phpcodesniffer-composer-installer": "^1.2.1",
         "mockery/mockery": "^1.6.15",
         "paragonie/random-lib": "^2.0.3",
         "php-mock/php-mock": "^2.7.0",
         "php-mock/php-mock-mockery": "^1.5.0",
-        "php-parallel-lint/php-parallel-lint": "^1.4.0",
-        "phpbench/phpbench": "^1.2.14",
-        "phpstan/extension-installer": "^1.4.3",
-        "phpstan/phpstan": "^2.3.5",
-        "phpstan/phpstan-mockery": "^2.0.0",
-        "phpstan/phpstan-phpunit": "^2.1.2",
-        "phpunit/phpunit": "^9.6.39",
-        "slevomat/coding-standard": "^8.31.3",
-        "squizlabs/php_codesniffer": "^4.0.4"
+        "phpunit/phpunit": "^9.6.39"
     },
     "replace": {
         "rhumsaa/uuid": "self.version"
@@ -59,11 +48,6 @@
         }
     },
     "config": {
-        "allow-plugins": {
-            "captainhook/plugin-composer": true,
-            "dealerdirect/phpcodesniffer-composer-installer": true,
-            "phpstan/extension-installer": true
-        },
         "sort-packages": true
     },
     "extra": {
